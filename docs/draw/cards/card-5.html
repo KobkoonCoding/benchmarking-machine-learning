@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>tomorrow</title><link rel="stylesheet" href="card.css">
+<div class="top"><b>Project 06 · 5</b><span>Market direction prediction · Python</span></div>
+<h1><span>Predict tomorrow’s</span><br><span>market</span></h1>
+<div class="sub">and find no gain</div>
+<p><b>The task:</b> forecast the next day of 49 US industries from past prices. One dollar, 2013 to 2023, costs paid:</p>
+<div class="pictures">
+<div><img src="made/money_hold.png"><b>buy and hold</b><span class="n">${{ e[shown]['net']['money']['same_close']['buy_and_hold']['one_dollar_becomes'] | .2f }}</span></div>
+<div class="ours"><img src="made/money_up.png"><b>our forecasts</b><span class="n">${{ e[shown]['net']['money']['same_close']['up']['after_costs']['one_dollar_becomes'] | .2f }}</span></div>
+<div class="wrong"><img src="made/money_best.png"><b>our surest fifth</b><span class="n">${{ e[shown]['net']['money']['same_close']['best']['after_costs']['one_dollar_becomes'] | .2f }}</span></div>
+</div>
+<div class="box"><h2>Skill is what beats “always up”</h2>
+<div class="eq"><tex>\Delta = \frac{1}{N} \sum_{t}</tex><span>(</span><div class="term"><tex>a_t</tex><span>our hits</span></div><span>−</span><div class="term ours"><tex>b_t</tex><span><b>hits of “always up”</b></span></div><span>)</span></div>
+<p><tex>N</tex>: days. Learn on five years, test on the next. Only Δ above 0 is skill.</p></div>
+<div class="numbers"><div class="ours"><span class="n">{{ 100 * e[shown]['net']['accuracy'][0] | .1f }}%</span>of our forecasts are right</div><div class="wrong"><span class="n">{{ 100 * e[shown]['net']['always_up'][0] | .1f }}%</span>by always saying “up”</div><div><span class="n">{{ e[shown]['net']['guesses'] | ,d }}</span>forecasts on unseen days</div></div>
+<pre>for T in range(2013, 2024):
+    old = (year >= T-5) &amp; (year &lt; T)
+    new = year == T
+    fit = learn(X[old][:-1], up[old][:-1])
+    hit = (fit(X[new]) > 0.5) == up[new]
+    <span class="ours">gain[T] = mean(hit) - mean(up[new])</span></pre>
+<footer><span>Data: Kenneth French’s library</span><b>Kobkoon Janngam</b></footer>

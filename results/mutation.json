@@ -1,0 +1,150 @@
+{
+ "mutants": 24,
+ "detected": 24,
+ "rows": [
+  {
+   "file": "net.py",
+   "original": "delta = delta * self.slope(a[k])",
+   "changed": "delta = delta * 1.0",
+   "detected": true
+  },
+  {
+   "file": "net.py",
+   "original": "+ back * self.bend(a[k]) * z_dot[k]",
+   "changed": "",
+   "detected": true
+  },
+  {
+   "file": "optim.py",
+   "original": "size * new_m[p] / (np.sqrt(new_s[p] / (1 - self.beta2**k))",
+   "changed": "size * new_m[p] / (np.sqrt(new_s[p])",
+   "detected": true
+  },
+  {
+   "file": "surface.py",
+   "original": "r * np.linalg.norm(theta[g]) / np.linalg.norm(r)",
+   "changed": "r / np.linalg.norm(r)",
+   "detected": true
+  },
+  {
+   "file": "vae.py",
+   "original": "to_l = 0.5 * to_code * spread * noise",
+   "changed": "to_l = to_code * spread * noise",
+   "detected": true
+  },
+  {
+   "file": "evidence.py",
+   "original": "0.5 * np.sum(e * e + l - z * z, axis=1)",
+   "changed": "0.5 * np.sum(e * e - z * z, axis=1)",
+   "detected": true
+  },
+  {
+   "file": "evidence.py",
+   "original": "+ 2 * np.log(spacing)",
+   "changed": "+ np.log(spacing)",
+   "detected": true
+  },
+  {
+   "file": "ppca.py",
+   "original": "s2 = s.values[k:].mean()",
+   "changed": "s2 = s.values[k:].max()",
+   "detected": true
+  },
+  {
+   "file": "labels.py",
+   "original": "B[here, columns] -= B[here, columns].mean(axis=0)",
+   "changed": "pass",
+   "detected": true
+  },
+  {
+   "file": "labels.py",
+   "original": "alpha * (scale @ W @ scale)",
+   "changed": "alpha * (scale @ scale @ W)",
+   "detected": true
+  },
+  {
+   "file": "labels.py",
+   "original": "free[rows] = False",
+   "changed": "pass",
+   "detected": true
+  },
+  {
+   "file": "spring.py",
+   "original": "return 2 * p[0], p[1] ** 2 + p[0] ** 2",
+   "changed": "return p[0], p[1] ** 2 + p[0] ** 2",
+   "detected": true
+  },
+  {
+   "file": "spring.py",
+   "original": "return 2 * p[0], p[1] ** 2 + p[0] ** 2",
+   "changed": "return 2 * p[0], p[1] ** 2",
+   "detected": true
+  },
+  {
+   "file": "physics_net.py",
+   "original": "slope * ddz - 2 * a * slope * dz * dz",
+   "changed": "slope * ddz",
+   "detected": true
+  },
+  {
+   "file": "physics_net.py",
+   "original": "(ddu / half**2 + mu * du / half",
+   "changed": "(ddu / half**2 + mu * du",
+   "detected": true
+  },
+  {
+   "file": "stocks.py",
+   "original": "before = years == year - 1",
+   "changed": "before = years == year",
+   "detected": true
+  },
+  {
+   "file": "stocks.py",
+   "original": "np.vstack([np.full((k, r.shape[1]), np.nan), r[:len(r) - k]]) / wild",
+   "changed": "np.vstack([r[k:], np.full((k, r.shape[1]), np.nan)]) / wild",
+   "detected": true
+  },
+  {
+   "file": "walk.py",
+   "original": "(years < test_year))[:-1]",
+   "changed": "(years < test_year))",
+   "detected": true
+  },
+  {
+   "file": "walk.py",
+   "original": "if p[i] > level / (len(p) - k)",
+   "changed": "if p[i] > level",
+   "detected": true
+  },
+  {
+   "file": "walk.py",
+   "original": "E = np.nan_to_num(D - mean)\n    running",
+   "changed": "E = np.nan_to_num(D)\n    running",
+   "detected": true
+  },
+  {
+   "file": "walk.py",
+   "original": "np.concatenate([[1.0], worth[:-1]])",
+   "changed": "np.concatenate([[1.0], worth[1:]])",
+   "detected": true
+  },
+  {
+   "file": "stocks.py",
+   "original": "wrong = np.isfinite(gap) &",
+   "changed": "wrong = np.isinf(gap) &",
+   "detected": true
+  },
+  {
+   "file": "evidence.py",
+   "original": "+ np.log(cell) + np.linalg.slogdet(to_z)[1])",
+   "changed": "+ np.log(cell))",
+   "detected": true
+  },
+  {
+   "file": "stats.py",
+   "original": "rows = ((first[:, None] + np.arange(block)) % n)",
+   "changed": "rows = ((first[:, None] + 0 * np.arange(block)) % n)",
+   "detected": true
+  }
+ ]
+}

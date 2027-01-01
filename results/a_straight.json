@@ -1,0 +1,38 @@
+[
+ {
+  "code": 2,
+  "seed": 0,
+  "exact_optimum": 88.2171,
+  "reached": 88.198,
+  "short_by": 0.0191711,
+  "noise_variance_optimum": 0.0460632,
+  "noise_variance_reached": 0.0460428
+ },
+ {
+  "code": 2,
+  "seed": 1,
+  "exact_optimum": 88.2171,
+  "reached": 88.1913,
+  "short_by": 0.0257776,
+  "noise_variance_optimum": 0.0460632,
+  "noise_variance_reached": 0.0460682
+ },
+ {
+  "code": 2,
+  "seed": 2,
+  "exact_optimum": 88.2171,
+  "reached": 88.1997,
+  "short_by": 0.0174445,
+  "noise_variance_optimum": 0.0460632,
+  "noise_variance_reached": 0.0460679
+ },
+ {
+  "code": 10,
+  "seed": 0,
+  "exact_optimum": 317.765,
+  "reached": 317.65,
+  "short_by": 0.115481,
+  "noise_variance_optimum": 0.0245004,
+  "noise_variance_reached": 0.0245123
+ }
+]

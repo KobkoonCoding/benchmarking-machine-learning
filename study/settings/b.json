@@ -1,0 +1,25 @@
+{
+ "chosen_on": "MNIST, 10,000 pictures, 10 draws, mean accuracy over 10 to 500 labels",
+ "spreading": {
+  "k": 5,
+  "alpha": 0.95
+ },
+ "laplace": {
+  "k": 5
+ },
+ "poisson": {
+  "k": 5
+ },
+ "self": {
+  "C": 300,
+  "sure": 0.8
+ },
+ "logistic": {
+  "C": 1000
+ },
+ "kernel": {
+  "C": 100,
+  "g": 0.3
+ },
+ "nearest": {}
+}

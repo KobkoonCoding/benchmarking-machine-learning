@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>spring</title><link rel="stylesheet" href="card.css">
+<div class="top"><b>Project 06 · 3</b><span>Physics-informed neural network · PyTorch</span></div>
+<h1><span>Forecast</span><br><span>a spring</span></h1>
+<div class="sub">after the data stop</div>
+<p><b>The task:</b> observe a spring for four swings, then forecast the next four without any readings.</p>
+<div class="strip wrong"><img src="made/spring_plain.png"><div><b>without the law</b><br>leaves the motion</div></div>
+<div class="strip ours"><img src="made/spring_taught.png"><div><b>with the law</b><span class="n">{{ 100 * picture_error['taught'] | .0f }}%</span>error here</div></div>
+<p>Dots: readings. White: the truth. Colour: the forecast.</p>
+<div class="box"><h2>Put the law into the loss</h2>
+<div class="eq small"><div class="term"><tex>\| y - u \|^2</tex><span>misfit to readings</span></div><span>+</span><div class="term ours"><tex>\lambda \| u'' + \mu u' + k u \|^2</tex><span><b>violation of the law</b></span></div></div>
+<p><tex>u</tex>: the forecast. <tex>\mu</tex>: friction, <tex>k</tex>: stiffness, both unknown. The blue part also holds where the readings stop.</p></div>
+<div class="numbers"><div class="ours"><span class="n">{{ round(c['kinds']['right']['readings_replaced_against']['wave'][0]) }}</span>extra readings bring a wave model level</div><div><span class="n">100</span>unseen springs in the test</div><div class="ours"><span class="n">{{ c['kinds']['right']['plain_over_taught']['median_ratio'][0] | .0f }}×</span>smaller error than without the law</div></div>
+<pre>miss = u(t_read) - y
+<span class="ours">law  = ddu(t_all) + mu*du(t_all) + k*u(t_all)</span>
+loss = mean(miss**2) + weight*mean(<span class="ours">law</span>**2)</pre>
+<footer><span>Data: simulated springs</span><b>Kobkoon Janngam</b></footer>

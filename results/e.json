@@ -1,0 +1,217 @@
+{
+ "settings": {
+  "chosen_on": "US stocks, test years 2003 to 2012, log loss",
+  "net": {
+   "window": 5,
+   "epochs": 2,
+   "decay": 0.01,
+   "hidden": [
+    32,
+    16
+   ]
+  },
+  "trees": {
+   "window": 5,
+   "trees": 50,
+   "leaves": 7
+  }
+ },
+ "industries": {
+  "net": {
+   "stocks": 49,
+   "days": 2768,
+   "guesses": 135632,
+   "says_up": 0.891744,
+   "accuracy": [
+    0.523696,
+    0.515151,
+    0.533016
+   ],
+   "always_up": [
+    0.531386,
+    0.521403,
+    0.542248
+   ],
+   "better_than_always_up": [
+    -0.00768993,
+    -0.0122834,
+    -0.00377492
+   ],
+   "log_loss_gain_over_base_rate": [
+    -0.0010414,
+    -0.00199888,
+    -0.00013015
+   ],
+   "better_than_always_up_until_2019": [
+    -0.0113392,
+    -0.017814,
+    -0.00550105
+   ],
+   "money": {
+    "same_close": {
+     "buy_and_hold": {
+      "return_per_year": 0.132288,
+      "return_per_risk": 0.745097,
+      "one_dollar_becomes": 3.59178
+     },
+     "equal_shares_every_day": {
+      "return_per_year": 0.130927,
+      "return_per_risk": 0.727525,
+      "one_dollar_becomes": 3.52183
+     },
+     "up": {
+      "before_costs": {
+       "return_per_year": 0.118824,
+       "return_per_risk": 0.69632,
+       "one_dollar_becomes": 3.13951
+      },
+      "after_costs": {
+       "return_per_year": 0.100764,
+       "return_per_risk": 0.590392,
+       "one_dollar_becomes": 2.57465
+      },
+      "money_invested": 0.891744,
+      "traded_each_day": 0.143336,
+      "even_cost_basis_points": [
+       0.563483,
+       -3.53773,
+       4.72401
+      ],
+      "after_costs_minus_same_share_of_equal_shares_per_year": [
+       -0.015989,
+       -0.0313988,
+       -0.000920881
+      ]
+     },
+     "best": {
+      "before_costs": {
+       "return_per_year": 0.170379,
+       "return_per_risk": 0.892222,
+       "one_dollar_becomes": 5.31406
+      },
+      "after_costs": {
+       "return_per_year": -0.00893512,
+       "return_per_risk": -0.0468049,
+       "one_dollar_becomes": 0.74171
+      },
+      "money_invested": 1.0,
+      "traded_each_day": 1.42313,
+      "even_cost_basis_points": [
+       1.09911,
+       -0.0255235,
+       2.35468
+      ],
+      "after_costs_minus_same_share_of_equal_shares_per_year": [
+       -0.139862,
+       -0.180005,
+       -0.0950407
+      ]
+     }
+    }
+   }
+  },
+  "trees": {
+   "stocks": 49,
+   "days": 2768,
+   "guesses": 135632,
+   "says_up": 0.86877,
+   "accuracy": [
+    0.52001,
+    0.510577,
+    0.529832
+   ],
+   "always_up": [
+    0.531386,
+    0.521403,
+    0.542248
+   ],
+   "better_than_always_up": [
+    -0.0113764,
+    -0.0199144,
+    -0.00398007
+   ],
+   "log_loss_gain_over_base_rate": [
+    -0.00228746,
+    -0.00347276,
+    -0.00109306
+   ],
+   "better_than_always_up_until_2019": [
+    -0.0100072,
+    -0.0214402,
+    0.000371795
+   ],
+   "money": {
+    "same_close": {
+     "buy_and_hold": {
+      "return_per_year": 0.132288,
+      "return_per_risk": 0.745097,
+      "one_dollar_becomes": 3.59178
+     },
+     "equal_shares_every_day": {
+      "return_per_year": 0.130927,
+      "return_per_risk": 0.727525,
+      "one_dollar_becomes": 3.52183
+     },
+     "up": {
+      "before_costs": {
+       "return_per_year": 0.0966339,
+       "return_per_risk": 0.556744,
+       "one_dollar_becomes": 2.44701
+      },
+      "after_costs": {
+       "return_per_year": 0.0747201,
+       "return_per_risk": 0.430525,
+       "one_dollar_becomes": 1.92372
+      },
+      "money_invested": 0.86877,
+      "traded_each_day": 0.173919,
+      "even_cost_basis_points": [
+       -3.9203,
+       -9.91842,
+       1.55943
+      ],
+      "after_costs_minus_same_share_of_equal_shares_per_year": [
+       -0.039025,
+       -0.0668841,
+       -0.0151445
+      ]
+     },
+     "best": {
+      "before_costs": {
+       "return_per_year": 0.122161,
+       "return_per_risk": 0.655654,
+       "one_dollar_becomes": 3.15945
+      },
+      "after_costs": {
+       "return_per_year": -0.0637688,
+       "return_per_risk": -0.34232,
+       "one_dollar_becomes": 0.409897
+      },
+      "money_invested": 1.0,
+      "traded_each_day": 1.47563,
+      "even_cost_basis_points": [
+       -0.237002,
+       -1.27258,
+       0.773179
+      ],
+      "after_costs_minus_same_share_of_equal_shares_per_year": [
+       -0.194695,
+       -0.231483,
+       -0.157623
+      ]
+     }
+    }
+   }
+  },
+  "many_tests": {
+   "tests": 98,
+   "pass_5_percent_uncorrected": 0,
+   "expected_by_luck": 4.9,
+   "pass_after_holm": 0,
+   "largest_t": 0.990048,
+   "luck_reaches": 3.11422,
+   "pass_after_block_bootstrap": 0
+  }
+ },
+ "coin": 0.5
+}

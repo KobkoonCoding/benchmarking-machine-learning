@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fiveideas"
+version = "1.0.0"
+description = "Five classic methods of machine learning, and how much data, labels or work each one replaces"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Kobkoon Janngam" }]
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "scikit-learn", "torch", "matplotlib", "pandas", "pyarrow", "lightgbm", "graphlearning", "pillow"]
+
+[project.optional-dependencies]
+notebook = ["nbformat", "nbclient", "ipykernel"]
+
+[project.urls]
+Repository = "https://github.com/KobkoonCoding/benchmarking-machine-learning"
+Author = "https://kobkoon.optimizecoe.com"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+fiveideas = ["LICENSE-*.txt"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

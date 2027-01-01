@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>clothes</title><link rel="stylesheet" href="card.css">
+<div class="top"><b>Project 06 · 1</b><span>Variational autoencoder · NumPy</span></div>
+<h1><span>Squeeze clothes</span><br><span>into 2 numbers</span></h1>
+<div class="sub">and draw them again</div>
+<p><b>The task:</b> encode a picture of 784 pixels in two numbers and rebuild it from those two alone.</p>
+<div class="pictures">
+<div><img src="made/clothes_true.png"><b>real pictures</b>784 pixels each</div>
+<div class="wrong"><img src="made/clothes_straight.png"><b>PCA</b><span class="n">{{ 100 * a['straight']['kind_right']['2'] | .0f }}%</span>kind recognised</div>
+<div class="ours"><img src="made/clothes_curved.png"><b>our model</b><span class="n">{{ 100 * a['autoencoder']['2']['kind_right'][0] | .0f }}%</span>kind recognised</div>
+</div>
+<div class="box"><h2>Rebuild well, stay close to the prior</h2>
+<div class="eq small"><tex>\log\, p(x) \ge</tex><div class="term ours"><tex>\mathbb{E}\, \log\, p(x | z)</tex><span><b>reconstruction</b></span></div><span>−</span><div class="term"><tex>\mathrm{KL}(q \| p)</tex><span>distance to prior</span></div></div>
+<p><tex>x</tex>: picture. <tex>z</tex>: its two numbers, drawn from <tex>q</tex>. Training maximises the right side. s2: noise variance.</p></div>
+<div class="numbers"><div class="ours"><span class="n">{{ round(a['autoencoder']['2']['straight_numbers_by_likelihood'][0]) }}</span>PCA components match our 2</div><div class="ours"><span class="n">{{ round(a['autoencoder']['10']['straight_numbers_by_likelihood'][0]) }}</span>PCA components match our 10</div><div><span class="n">10,000</span>unseen pictures in the test</div></div>
+<pre>m, l  = encode(x)
+z     = m + exp(l / 2) * noise
+<span class="ours">miss  = sum((decode(z) - x)**2) / (2 * s2)</span>
+price = sum(m**2 + exp(l) - 1 - l) / 2
+loss  = <span class="ours">miss</span> + price + 392 * log(2 * pi * s2)</pre>
+<footer><span>Data: Fashion-MNIST</span><b>Kobkoon Janngam</b></footer>

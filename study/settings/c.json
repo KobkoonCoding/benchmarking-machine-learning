@@ -1,0 +1,24 @@
+{
+ "chosen_on": "40 development springs, median forecast error",
+ "taught": {
+  "weight": 10,
+  "first": 8,
+  "hidden": 48,
+  "layers": 1,
+  "grow": false
+ },
+ "plain": {
+  "weight": 0,
+  "first": 8,
+  "decay": 1.0,
+  "hidden": 48,
+  "layers": 1
+ },
+ "plain_with_readings_ahead": {
+  "weight": 0,
+  "first": 16,
+  "decay": 1e-06,
+  "hidden": 48,
+  "layers": 1
+ }
+}

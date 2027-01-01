@@ -1,0 +1,17 @@
+{
+ "chosen_on": "US stocks, test years 2003 to 2012, log loss",
+ "net": {
+  "window": 5,
+  "epochs": 2,
+  "decay": 0.01,
+  "hidden": [
+   32,
+   16
+  ]
+ },
+ "trees": {
+  "window": 5,
+  "trees": 50,
+  "leaves": 7
+ }
+}

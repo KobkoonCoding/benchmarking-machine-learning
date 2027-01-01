@@ -1,0 +1,48 @@
+/* The dark card, 1200 wide. Yellow only for the title and the line above the numbers; blue is our way, orange the usual way or a loss. */
+@font-face{font-family:BC;font-weight:700;src:url("../fonts/BarlowCondensed-Bold.ttf")}
+@font-face{font-family:BC;font-weight:600;src:url("../fonts/BarlowCondensed-SemiBold.ttf")}
+@font-face{font-family:OS;font-weight:500;src:url("../fonts/OpenSans-Medium.ttf")}
+@font-face{font-family:OS;font-weight:700;src:url("../fonts/OpenSans-Bold.ttf")}
+:root{--ground:#0B0C0E;--panel:#171A20;--ink:#F4F6F8;--name:#FFD23F;--ours:#5AA7FF;--wrong:#FF7A45}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;background:var(--ground);color:var(--ink);font:500 38px/1.32 OS;padding:44px 56px 36px}
+p{text-wrap:pretty}
+.top{display:flex;align-items:baseline;gap:22px;white-space:nowrap}
+.top b{font:700 70px/1 BC}
+.top span{font:600 39px/1 BC;letter-spacing:.07em;text-transform:uppercase}
+h1{font:700 100px/.93 BC;color:var(--name);text-transform:uppercase;margin-top:10px;white-space:nowrap}
+h1 span{display:inline-block}
+.sub{font:700 76px/1.02 BC;text-align:right;margin-top:6px}
+.sub+p{margin-top:20px}
+math{font-family:"Cambria Math","STIX Two Math",math;white-space:nowrap}
+.whole{white-space:nowrap}
+p math{font-size:44px}
+.pictures{margin-top:20px;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:20px;text-align:center}
+.pictures div{text-wrap:balance;line-height:1.25}
+.pictures img{width:100%;display:block;margin-bottom:6px}
+.pictures b{display:block}
+.pictures .n,.strip .n{font:700 92px/1 BC;display:block}
+.wide{width:100%;display:block;margin-top:16px}
+.strip{display:grid;grid-template-columns:760px 1fr;gap:26px;align-items:center;margin-top:10px;line-height:1.2}
+.strip img{width:100%;display:block}
+.box{margin-top:26px;background:var(--panel);padding:20px 30px 22px;border-left:10px solid var(--ours)}
+.box h2{font:700 50px/1 BC;letter-spacing:.01em;margin-bottom:12px}
+.eq{display:flex;align-items:baseline;gap:20px;margin-bottom:12px}
+.eq math{font-size:72px}
+.eq.small math{font-size:62px}
+.eq>span{font-size:60px}
+.term>span{display:block;border-top:5px solid currentColor;margin-top:6px;padding-top:4px;white-space:nowrap}
+.term>span math{font-size:44px}
+.ours{color:var(--ours)}.wrong{color:var(--wrong)}
+.numbers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:34px;margin-top:28px;border-top:6px solid var(--name);padding-top:20px;line-height:1.22}
+.numbers div{text-wrap:balance}
+.numbers .n{font:700 138px/.95 BC;display:block;white-space:nowrap}
+pre{font:38px/1.3 Consolas,monospace;margin-top:26px;background:var(--panel);padding:20px 30px;white-space:pre}
+footer{margin-top:22px;display:flex;justify-content:space-between;white-space:nowrap}
+/* the main picture: five rows */
+.rows{margin-top:26px}
+.row{display:grid;grid-template-columns:140px 420px 50px 1fr;column-gap:24px;align-items:center;border-top:3px solid var(--ink);padding:14px 0}
+.row div{text-wrap:balance;line-height:1.22}
+.row img{width:140px;display:block}
+.row b{display:block;font:700 76px/1 BC}
+.row .is{font:700 76px/1 BC}

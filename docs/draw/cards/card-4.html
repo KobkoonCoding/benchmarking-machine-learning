@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>network</title><link rel="stylesheet" href="card.css">
+<div class="top"><b>Project 06 · 4</b><span>Backpropagation · NumPy only</span></div>
+<h1><span>Build a neural</span><br><span>net by hand</span></h1>
+<div class="sub">and watch it learn</div>
+<p><b>The task:</b> read handwritten digits. Height: the loss (log scale) in 2 of {{ timing['weights'] | ,d }} directions. Blue: the path of the training.</p>
+<img class="wide" src="made/surface.png">
+<div class="box"><h2>Pass the error back, layer by layer</h2>
+<div class="eq"><span class="ours"><tex>\delta_{l-1} = (\delta_l W_l^\top) \odot \phi'(z_{l-1})</tex></span></div>
+<p><tex>\delta</tex>: error signal of a layer. <tex>W</tex>: weights. <tex>\phi'</tex>: slope of the activation at its input <tex>z</tex>. One backward run gives the slopes of all weights.</p></div>
+<div class="numbers"><div class="ours"><span class="n">{{ timing['times_cheaper'][0] | ,.0f }}×</span>faster than central differences</div><div><span class="n">14</span>decimals of the weights equal PyTorch’s</div><div class="ours"><span class="n">{{ 100 * d['mean_and_interval']['test_accuracy'][0] | .0f }}%</span>of new digits read correctly</div></div>
+<pre>delta = (p - target) / n
+for l in reversed(range(layers)):
+    dW[l] = a[l].T @ delta
+    db[l] = delta.sum(axis=0)
+    <span class="ours">delta = (delta @ W[l].T) * (1 - a[l]**2)</span></pre>
+<footer><span>Data: handwritten digits</span><b>Kobkoon Janngam</b></footer>

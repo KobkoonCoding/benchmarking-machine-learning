@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>labels</title><link rel="stylesheet" href="card.css">
+<div class="top"><b>Project 06 · 2</b><span>Semi-supervised learning · NumPy, SciPy</span></div>
+<h1><span>Make 50 labels</span><br><span>work like {{ round(b['sets']['digits']['labels_replaced']['50'][0]) }}</span></h1>
+<div class="sub">on handwritten digits</div>
+<p><b>The task:</b> only 50 of 1,797 digits carry a label. Name the other 1,747.</p>
+<div class="pictures">
+<div><img src="made/labels_given.png"><b>50 labels</b>neighbours look alike</div>
+<div class="wrong"><img src="made/labels_alone.png"><b>labels only</b><span class="n">{{ 100 - 100 * b['sets']['digits']['accuracy']['kernel']['50'][0] | .0f }}%</span>read wrongly</div>
+<div class="ours"><img src="made/labels_spread.png"><b>with all digits</b><span class="n">{{ 100 - 100 * b['sets']['digits']['accuracy']['spreading']['50'][0] | .0f }}%</span>read wrongly</div>
+</div>
+<div class="box"><h2>Let the neighbours vote</h2>
+<div class="eq"><tex>F =</tex><div class="term ours"><tex>\alpha\, S F</tex><span><b>votes of neighbours</b></span></div><span>+</span><div class="term"><tex>(1 - \alpha)\, Y</tex><span>the 50 known labels</span></div></div>
+<p><tex>S</tex>: similarities <tex>W</tex>, normalised. <tex>\alpha</tex> = {{ b['settings']['spreading']['alpha'] }}. The votes <tex>F</tex> are the unique fixed point of this equation.</p></div>
+<div class="numbers"><div class="ours"><span class="n">{{ round(b['sets']['digits']['labels_replaced']['50'][0]) }}</span>labels matched by 50 on digits</div><div><span class="n">{{ round(b['sets']['fashion']['labels_replaced']['50'][0]) }}</span>labels matched by 50 on clothes</div><div><span class="n">100</span>random draws of the labels</div></div>
+<pre>d = W.sum(axis=1)
+<span class="ours">S = W / sqrt(outer(d, d))</span>
+F = solve(I - alpha * <span class="ours">S</span>, (1 - alpha) * Y)
+guess = F.argmax(axis=1)</pre>
+<footer><span>Data: handwritten digits</span><b>Kobkoon Janngam</b></footer>

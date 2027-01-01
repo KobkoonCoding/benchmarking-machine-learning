@@ -1,0 +1,102 @@
+{
+ "supported": 11,
+ "of": 16,
+ "rows": [
+  {
+   "name": "A1",
+   "hypothesis": "A linear autoencoder reaches the optimum of probabilistic PCA to 0.5 nats",
+   "supported": true,
+   "found": "short by 0.02, 0.03, 0.02, 0.12 nats"
+  },
+  {
+   "name": "A2",
+   "hypothesis": "Two latent variables equal at least 10 components of probabilistic PCA",
+   "supported": true,
+   "found": "13.4 [12.3, 14.4] by the training bound"
+  },
+  {
+   "name": "A3",
+   "hypothesis": "The kind of clothing is recognised from two numbers in under 75% of cases, from twenty in at least 80%",
+   "supported": true,
+   "found": "74.5% and 85.7%"
+  },
+  {
+   "name": "B1",
+   "hypothesis": "Table 2 of Calder and others 2020 reproduced within 2 points",
+   "supported": true,
+   "found": "largest gap: Laplace 0.9, Poisson 1.1 points"
+  },
+  {
+   "name": "B2",
+   "hypothesis": "On digits, 50 labels with the unlabelled pictures are worth at least 100 labels",
+   "supported": true,
+   "found": "178 [165, 191] labels"
+  },
+  {
+   "name": "B3",
+   "hypothesis": "On CIFAR-10 pixels label spreading is worse from 100 labels on",
+   "supported": true,
+   "found": "100 labels: -3.5 points; 200 labels: -4.8 points; 500 labels: -6.5 points"
+  },
+  {
+   "name": "B4",
+   "hypothesis": "Cross-validation inside the labels picks the better method in at least 80% of draws, for each set and 50 labels or more",
+   "supported": false,
+   "found": "digits 50: 100%; digits 100: 99%; digits 200: 100%; digits 500: 99%; fashion 50: 63%; fashion 100: 46%; fashion 200: 66%; fashion 500: 70%; cifar 50: 69%; cifar 100: 75%; cifar 200: 88%; cifar 500: 100%"
+  },
+  {
+   "name": "C1",
+   "hypothesis": "Over 200 noise draws of the public study least squares has the smaller typical error in both constants",
+   "supported": false,
+   "found": "network / least squares: friction 1.002 [0.988, 1.016], stiffness 1.002 [0.990, 1.014]"
+  },
+  {
+   "name": "C2",
+   "hypothesis": "Without the equation the forecast is worse than zero motion; with it the error is at least 5 times smaller",
+   "supported": false,
+   "found": "error 1.00 without, 0.078 with; ratio 12.8 [10.5, 15.4]"
+  },
+  {
+   "name": "C3",
+   "hypothesis": "With a misspecified equation least squares has the smaller median error, for both kinds of friction",
+   "supported": false,
+   "found": "square drag: 0.143 against 0.147; dry friction: 0.121 against 0.114"
+  },
+  {
+   "name": "C4",
+   "hypothesis": "On the real spring least squares forecasts better than the network in at least 10 of 15 recordings",
+   "supported": true,
+   "found": "11 of 15"
+  },
+  {
+   "name": "D1",
+   "hypothesis": "After 500 steps our weights equal PyTorch's to 1e-10",
+   "supported": true,
+   "found": "largest difference 1.6e-15"
+  },
+  {
+   "name": "D2",
+   "hypothesis": "The best plane shows less than 20 points more of the path than of a random walk (76%)",
+   "supported": false,
+   "found": "98.0% against 76.0%"
+  },
+  {
+   "name": "D3",
+   "hypothesis": "The Hessian has negative curvature at the end of training, and at least 90% of random planes show none",
+   "supported": true,
+   "found": "857 of 2778 directions have negative curvature; 100.0% of planes show none"
+  },
+  {
+   "name": "E1",
+   "hypothesis": "Accuracy is not above \"always up\": upper limit of the difference below 1 point",
+   "supported": true,
+   "found": "-0.77 [-1.23, -0.38] points"
+  },
+  {
+   "name": "E2",
+   "hypothesis": "After costs the strategy earns less than buy and hold, also per unit of risk",
+   "supported": true,
+   "found": "10.1% a year against 13.2%; per risk 0.59 against 0.75"
+  }
+ ]
+}

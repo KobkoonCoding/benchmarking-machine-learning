@@ -1,0 +1,13 @@
+{
+ "fashion/train-images-idx3-ubyte.gz": "3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84",
+ "fashion/train-labels-idx1-ubyte.gz": "a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845",
+ "fashion/t10k-images-idx3-ubyte.gz": "346e55b948d973a97e58d2351dde16a484bd415d4595297633bb08f03db6a073",
+ "fashion/t10k-labels-idx1-ubyte.gz": "67da17c76eaffca5446c3361aaab5c3cd6d1c2608764d35dfb1850b086bf8dd5",
+ "mnist/train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+ "mnist/train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c",
+ "graph/FashionMNIST_vae.npz": "f0be48eb61ec2f80ba926a471f444fa40c0520d829a3fed09301e45d1fdd7ccc",
+ "graph/FashionMNIST_labels.npz": "4fd1b6f71fcb861455c3379ed34292633fc91d8d580f45571155840db7af001f",
+ "cifar/cifar-10-binary.tar.gz": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+ "spring/mass_spring_data.zip": "f56d4d597311bb5cb8b53512a5d1108f36409794d383fbb9070f0d7ebdc5e6e6",
+ "french/49_Industry_Portfolios_daily_CSV.zip": "40f34cf571d1f6ae4aed9474ef4445adfdd06a34f6bd826b5830853d50d68353"
+}

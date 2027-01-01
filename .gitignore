@@ -1,0 +1,9 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+results-quick/
+*.egg-info/
+docs/draw/cards/made/
+docs/draw/cards/*.rendered.html

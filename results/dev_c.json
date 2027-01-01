@@ -1,0 +1,244 @@
+{
+ "taught": [
+  {
+   "weight": 0.1,
+   "first": 8,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 0.13409,
+   "worst_tenth": 0.294738
+  },
+  {
+   "weight": 0.1,
+   "first": 16,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 0.135035,
+   "worst_tenth": 0.291482
+  },
+  {
+   "weight": 1,
+   "first": 8,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 0.107465,
+   "worst_tenth": 0.235482
+  },
+  {
+   "weight": 1,
+   "first": 16,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 0.107507,
+   "worst_tenth": 0.226698
+  },
+  {
+   "weight": 10,
+   "first": 8,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 0.0961948,
+   "worst_tenth": 0.212556
+  },
+  {
+   "weight": 10,
+   "first": 16,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 0.0962222,
+   "worst_tenth": 0.212576
+  },
+  {
+   "weight": 100,
+   "first": 8,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 0.100014,
+   "worst_tenth": 0.207019
+  },
+  {
+   "weight": 100,
+   "first": 16,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 0.100033,
+   "worst_tenth": 0.206433
+  },
+  {
+   "weight": 1,
+   "first": 8,
+   "hidden": 24,
+   "layers": 2,
+   "median_error": 0.114476,
+   "worst_tenth": 0.235294
+  },
+  {
+   "weight": 10,
+   "first": 8,
+   "hidden": 24,
+   "layers": 2,
+   "median_error": 0.0962265,
+   "worst_tenth": 0.212522
+  },
+  {
+   "weight": 1,
+   "first": 8,
+   "hidden": 48,
+   "layers": 1,
+   "grow": false,
+   "median_error": 0.107393,
+   "worst_tenth": 0.235285
+  },
+  {
+   "weight": 10,
+   "first": 8,
+   "hidden": 48,
+   "layers": 1,
+   "grow": false,
+   "median_error": 0.0961757,
+   "worst_tenth": 0.21252
+  }
+ ],
+ "plain": [
+  {
+   "weight": 0,
+   "first": 4,
+   "decay": 1e-06,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 8.43648,
+   "worst_tenth": 16.7706,
+   "median_error_with_16_ahead": 0.154258
+  },
+  {
+   "weight": 0,
+   "first": 4,
+   "decay": 0.0001,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 16.8027,
+   "worst_tenth": 28.5059,
+   "median_error_with_16_ahead": 0.600164
+  },
+  {
+   "weight": 0,
+   "first": 4,
+   "decay": 0.01,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 1.1745,
+   "worst_tenth": 1.35244,
+   "median_error_with_16_ahead": 1.00007
+  },
+  {
+   "weight": 0,
+   "first": 8,
+   "decay": 1e-06,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 7.71401,
+   "worst_tenth": 19.5658,
+   "median_error_with_16_ahead": 0.155003
+  },
+  {
+   "weight": 0,
+   "first": 8,
+   "decay": 0.0001,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 24.8927,
+   "worst_tenth": 35.1898,
+   "median_error_with_16_ahead": 0.36795
+  },
+  {
+   "weight": 0,
+   "first": 8,
+   "decay": 0.01,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 1.17507,
+   "worst_tenth": 1.35235,
+   "median_error_with_16_ahead": 1.00026
+  },
+  {
+   "weight": 0,
+   "first": 16,
+   "decay": 1e-06,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 8.86899,
+   "worst_tenth": 20.296,
+   "median_error_with_16_ahead": 0.154191
+  },
+  {
+   "weight": 0,
+   "first": 16,
+   "decay": 0.0001,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 23.5927,
+   "worst_tenth": 30.4364,
+   "median_error_with_16_ahead": 0.340127
+  },
+  {
+   "weight": 0,
+   "first": 16,
+   "decay": 0.01,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 1.17505,
+   "worst_tenth": 1.35224,
+   "median_error_with_16_ahead": 1.00022
+  },
+  {
+   "weight": 0,
+   "first": 8,
+   "decay": 1e-06,
+   "hidden": 24,
+   "layers": 2,
+   "median_error": 4.23408,
+   "worst_tenth": 10.4567,
+   "median_error_with_16_ahead": 0.163953
+  },
+  {
+   "weight": 0,
+   "first": 8,
+   "decay": 0.0001,
+   "hidden": 24,
+   "layers": 2,
+   "median_error": 4.68096,
+   "worst_tenth": 9.12787,
+   "median_error_with_16_ahead": 0.159244
+  },
+  {
+   "weight": 0,
+   "first": 8,
+   "decay": 0.01,
+   "hidden": 24,
+   "layers": 2,
+   "median_error": 1.14075,
+   "worst_tenth": 1.3086,
+   "median_error_with_16_ahead": 1.00002
+  },
+  {
+   "weight": 0,
+   "first": 8,
+   "decay": 0.1,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 1.00005,
+   "worst_tenth": 1.00241,
+   "median_error_with_16_ahead": 1.0
+  },
+  {
+   "weight": 0,
+   "first": 8,
+   "decay": 1.0,
+   "hidden": 48,
+   "layers": 1,
+   "median_error": 0.999937,
+   "worst_tenth": 1.00013,
+   "median_error_with_16_ahead": 0.999872
+  }
+ ]
+}

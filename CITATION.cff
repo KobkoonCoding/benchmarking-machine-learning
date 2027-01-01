@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+type: software
+title: "What is an idea worth? 5 classics, measured"
+abstract: >-
+  Five classic methods of machine learning (variational autoencoder, label spreading, physics-informed network,
+  backpropagation, forecasting market direction), measured by how much data, labels or work each one replaces.
+authors:
+  - given-names: Kobkoon
+    family-names: Janngam
+    website: https://kobkoon.optimizecoe.com
+repository-code: "https://github.com/KobkoonCoding/benchmarking-machine-learning"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+keywords:
+  - machine learning
+  - benchmarking
+  - variational autoencoder
+  - semi-supervised learning
+  - physics-informed neural networks
+  - backpropagation
+  - market direction prediction
+  - backtesting

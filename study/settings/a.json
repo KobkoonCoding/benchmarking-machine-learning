@@ -1,0 +1,1 @@
+{"hidden": [512, 256, 64], "rate": 0.002, "decay": 0, "epochs": 120, "codes": [2, 5, 10, 20], "seeds": 5, "chosen_on": "10,000 development pictures, two rounds of 8 trials (results/dev_a1.json, dev_a2.json)"}

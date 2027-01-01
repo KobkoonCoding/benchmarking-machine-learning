@@ -1,0 +1,22 @@
+{
+ "weights": 2778,
+ "passes_for_differences": 5556,
+ "loss_seconds": 0.00122574,
+ "gradient_seconds": 0.0019079,
+ "gradient_costs_passes": [
+  1.50722,
+  1.41398,
+  1.60354
+ ],
+ "times_cheaper": [
+  3686.27,
+  3471.5,
+  3929.42
+ ],
+ "differences_seconds_measured": 6.68069,
+ "times_cheaper_measured": 3501.59,
+ "multiplications_forward": 2720,
+ "multiplications_forward_and_back": 6112,
+ "relative_error_of_differences": 1.36554e-08,
+ "repeats": 30
+}
